@@ -20,11 +20,11 @@ MenubarX Pro 说白了就是个菜单栏上的迷你浏览器，但别小看它 
 
 | 功能特性 | 免费版 | Pro版 |
 |---------|--------|-------|
-| 标签页数量 | 有限制 | 无限制  [点击购买](https://lizhi.shop/products/menubarx-pro?cid=7bbix2xj) |
-| 书签收藏 | 有限制 | 无限制  [点击购买](https://lizhi.shop/products/menubarx-pro?cid=7bbix2xj) |
-| 广告屏蔽 | ❌ | ✅ 支持AdBlock  [点击购买](https://lizhi.shop/products/menubarx-pro?cid=7bbix2xj) |
-| 自定义脚本 | ❌ | ✅ JS/CSS脚本注入  [点击购买](https://lizhi.shop/products/menubarx-pro?cid=7bbix2xj)) |
-| iCloud同步 | ❌ | ✅ 多设备同步  [点击购买](https://lizhi.shop/products/menubarx-pro?cid=7bbix2xj) |
+| 标签页数量 | 有限制 | 无限制   |
+| 书签收藏 | 有限制 | 无限制  |
+| 广告屏蔽 | ❌ | ✅ 支持AdBlock   |
+| 自定义脚本 | ❌ | ✅ JS/CSS脚本注入  |
+| iCloud同步 | ❌ | ✅ 多设备同步 |
 | 价格 | 免费 | 仅需35元终身买断  [点击购买](https://lizhi.shop/products/menubarx-pro?cid=7bbix2xj) |
 
 Pro版还有个黑科技——可以设定自动化场景，比如"Git提交时自动刷新Jira看板"，这对开发者来说简直是福音 。隐私方面也做得很到位，能拦截Canvas指纹追踪，广告屏蔽名单更新频率达到分钟级 。
